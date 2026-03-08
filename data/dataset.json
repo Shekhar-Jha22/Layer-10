@@ -1,0 +1,259 @@
+{
+  "project": "DataSync",
+  "description": "An open-source real-time data synchronization library",
+  "source": "Synthetic GitHub Issues dataset (generated for demonstration)",
+  "artifacts": [
+    {
+      "id": "issue-001",
+      "type": "issue",
+      "title": "Race condition in SyncEngine when multiple writers access same key",
+      "body": "We're seeing intermittent data corruption when two or more threads write to the same key simultaneously. The SyncEngine doesn't appear to use proper locking. Reproducible with 4+ concurrent writers at ~100 ops/sec. Affects versions 2.1.0 through 2.3.1.\n\nAssigning this to @maya_chen since she owns the concurrency module. This is a critical bug — we need a fix before the 2.4.0 release scheduled for March 15.",
+      "author": "alex_torres",
+      "created_at": "2024-01-08T09:14:22Z",
+      "state": "closed",
+      "labels": ["bug", "critical", "concurrency"],
+      "comments": [
+        {
+          "id": "comment-001-1",
+          "author": "maya_chen",
+          "body": "Confirmed. The write path in SyncEngine.merge() has no mutex around the key lookup + write sequence. I'll implement a ReadWriteLock here. ETA: 2 days.",
+          "created_at": "2024-01-08T11:30:00Z"
+        },
+        {
+          "id": "comment-001-2",
+          "author": "priya_nair",
+          "body": "I reviewed the fix proposal from Maya. The ReadWriteLock approach is correct but we should also consider using optimistic concurrency with CAS operations for the hot path. Leaving the final decision to Maya.",
+          "created_at": "2024-01-09T08:00:00Z"
+        },
+        {
+          "id": "comment-001-3",
+          "author": "maya_chen",
+          "body": "After benchmarking both approaches, I'm going with CAS + fallback to mutex for high-contention keys. PR #47 is up for review. @alex_torres please verify on your end.",
+          "created_at": "2024-01-10T14:20:00Z"
+        },
+        {
+          "id": "comment-001-4",
+          "author": "alex_torres",
+          "body": "Verified. Data corruption is gone with 8 concurrent writers at 500 ops/sec. Closing this issue. The fix will ship in 2.4.0.",
+          "created_at": "2024-01-11T10:05:00Z"
+        }
+      ]
+    },
+    {
+      "id": "issue-002",
+      "type": "issue",
+      "title": "Add support for Redis as a backend storage provider",
+      "body": "Currently DataSync only supports in-memory and SQLite backends. Many production users (including our team at Acme Corp) need Redis support for distributed deployments. Proposing we add a RedisBackend class implementing the StorageProvider interface.\n\nI'm happy to contribute this if the maintainers are interested. @james_wright @maya_chen — thoughts?",
+      "author": "lena_hoffman",
+      "created_at": "2024-01-12T16:45:00Z",
+      "state": "open",
+      "labels": ["enhancement", "backend", "redis"],
+      "comments": [
+        {
+          "id": "comment-002-1",
+          "author": "james_wright",
+          "body": "Great idea, Lena. Redis backend is on our Q1 roadmap. We'd welcome a community contribution. The StorageProvider interface is in src/backends/provider.ts. Key methods to implement: get, set, delete, watch, transaction.",
+          "created_at": "2024-01-13T09:10:00Z"
+        },
+        {
+          "id": "comment-002-2",
+          "author": "maya_chen",
+          "body": "One concern: Redis transactions use MULTI/EXEC which is different from our SQLite transaction model. We might need to extend the StorageProvider interface to support backend-specific transaction semantics. Let me draft a proposal.",
+          "created_at": "2024-01-13T11:45:00Z"
+        },
+        {
+          "id": "comment-002-3",
+          "author": "lena_hoffman",
+          "body": "I've opened PR #52 with an initial implementation. I handled Redis transactions using a pipeline approach. Maya, I'd love your review on the transaction abstraction — I may have missed edge cases.",
+          "created_at": "2024-01-20T15:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "issue-003",
+      "type": "issue",
+      "title": "Performance regression in v2.3.0: sync throughput dropped 40%",
+      "body": "After upgrading from 2.2.1 to 2.3.0, our sync throughput dropped from ~50k ops/sec to ~30k ops/sec. Using the SQLite backend, 2 worker threads, 1000-byte average payload.\n\nBisected to commit a3f9c2b ('Add audit logging to all write operations'). The audit log writes appear to be happening synchronously on the critical path.",
+      "author": "raj_patel",
+      "created_at": "2024-01-15T13:20:00Z",
+      "state": "closed",
+      "labels": ["bug", "performance", "regression"],
+      "comments": [
+        {
+          "id": "comment-003-1",
+          "author": "james_wright",
+          "body": "I introduced that commit. The audit logging was intentionally synchronous to ensure durability, but I agree the performance impact is too high. We should move to async audit writes with a write-ahead buffer. I'll fix this in 2.3.1.",
+          "created_at": "2024-01-15T15:00:00Z"
+        },
+        {
+          "id": "comment-003-2",
+          "author": "priya_nair",
+          "body": "James, consider using a ring buffer for the audit log with configurable flush intervals. The user can trade off durability vs. performance. Default flush every 100ms should be a good balance.",
+          "created_at": "2024-01-16T09:30:00Z"
+        },
+        {
+          "id": "comment-003-3",
+          "author": "james_wright",
+          "body": "Implemented async audit logging with a configurable ring buffer (default flush: 100ms, max size: 10k entries). PR #49 restores throughput to 2.2.1 levels. The AuditConfig option is now exposed in SyncEngine constructor.",
+          "created_at": "2024-01-17T14:00:00Z"
+        },
+        {
+          "id": "comment-003-4",
+          "author": "raj_patel",
+          "body": "Tested PR #49. Throughput is back to 52k ops/sec. Excellent fix. This should be backported to 2.3.x.",
+          "created_at": "2024-01-18T10:15:00Z"
+        }
+      ]
+    },
+    {
+      "id": "issue-004",
+      "type": "issue",
+      "title": "Document the conflict resolution policy for concurrent edits",
+      "body": "The README mentions 'last-write-wins' as the default conflict resolution strategy, but the actual behavior seems to be 'highest-version-wins' based on my reading of ConflictResolver.java. The docs are misleading and causing confusion for new users.\n\nCc: @alex_torres who wrote the original README section.",
+      "author": "sofia_lombardi",
+      "created_at": "2024-01-18T10:00:00Z",
+      "state": "closed",
+      "labels": ["documentation", "conflict-resolution"],
+      "comments": [
+        {
+          "id": "comment-004-1",
+          "author": "alex_torres",
+          "body": "You're right, Sofia. I wrote that section when the behavior was LWW, but we switched to version-vector based resolution in v2.0. I'll update the docs. The current policy is: highest vector clock wins; ties broken by node ID lexicographic order.",
+          "created_at": "2024-01-18T14:30:00Z"
+        },
+        {
+          "id": "comment-004-2",
+          "author": "maya_chen",
+          "body": "We should also add a section on custom ConflictResolver implementations. Users can plug in their own resolver (e.g., CRDT-based) by implementing the ConflictResolver interface.",
+          "created_at": "2024-01-19T09:00:00Z"
+        },
+        {
+          "id": "comment-004-3",
+          "author": "sofia_lombardi",
+          "body": "PR #50 updates the docs with accurate conflict resolution description and adds examples for custom resolvers. Also added a comparison table: LWW vs. vector clock vs. CRDT approaches.",
+          "created_at": "2024-01-22T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "issue-005",
+      "type": "issue",
+      "title": "Add Prometheus metrics endpoint for operational visibility",
+      "body": "We're running DataSync in production at TechFlow Inc. and have no visibility into internal metrics (queue depth, sync latency, error rates). We need a /metrics endpoint compatible with Prometheus.\n\nSuggested metrics:\n- datasync_sync_ops_total (counter)\n- datasync_sync_latency_seconds (histogram)\n- datasync_queue_depth (gauge)\n- datasync_errors_total (counter by error type)",
+      "author": "kwame_asante",
+      "created_at": "2024-01-20T11:00:00Z",
+      "state": "open",
+      "labels": ["enhancement", "observability", "metrics"],
+      "comments": [
+        {
+          "id": "comment-005-1",
+          "author": "priya_nair",
+          "body": "This is on our observability roadmap for Q2. We were planning to add OpenTelemetry support which would cover Prometheus via the OTLP exporter. Would OpenTelemetry work for your use case, Kwame?",
+          "created_at": "2024-01-21T09:00:00Z"
+        },
+        {
+          "id": "comment-005-2",
+          "author": "kwame_asante",
+          "body": "OpenTelemetry works for us. Our team at TechFlow already uses the OTel collector. As long as we can scrape Prometheus format, we're good. I can help with the implementation if you share the instrumentation plan.",
+          "created_at": "2024-01-21T12:30:00Z"
+        },
+        {
+          "id": "comment-005-3",
+          "author": "priya_nair",
+          "body": "Great. I'll own the OTel integration. Plan: instrument SyncEngine and AuditLog with OTel spans and metrics, expose /metrics in Prometheus format via the prometheus-client library. Target: v2.5.0.",
+          "created_at": "2024-01-22T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "issue-006",
+      "type": "issue",
+      "title": "SyncEngine.close() leaks file handles on Windows",
+      "body": "On Windows 11, calling SyncEngine.close() does not properly release SQLite file handles. This causes 'file in use' errors when the application tries to delete the database file after closing the engine. Linux/macOS are not affected.\n\nReproduced on DataSync 2.3.1 with Python 3.11 and SQLite 3.40.",
+      "author": "nina_okafor",
+      "created_at": "2024-01-25T08:30:00Z",
+      "state": "closed",
+      "labels": ["bug", "windows", "sqlite"],
+      "comments": [
+        {
+          "id": "comment-006-1",
+          "author": "maya_chen",
+          "body": "Confirmed on my Windows VM. The issue is that we're not calling connection.close() on the WAL-mode connection before engine shutdown. WAL mode holds an extra read lock that's not released by our cleanup code. Fix: explicitly close all connections in shutdown sequence.",
+          "created_at": "2024-01-25T11:00:00Z"
+        },
+        {
+          "id": "comment-006-2",
+          "author": "nina_okafor",
+          "body": "Fix verified in PR #55. Windows file handles are now properly released. Will this be included in 2.3.2?",
+          "created_at": "2024-01-26T09:45:00Z"
+        },
+        {
+          "id": "comment-006-3",
+          "author": "james_wright",
+          "body": "Yes, this fix will be in 2.3.2 which we're releasing this week. Thanks for the detailed bug report, Nina.",
+          "created_at": "2024-01-26T14:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "issue-007",
+      "type": "issue",
+      "title": "Decision: Switch default serialization from JSON to MessagePack",
+      "body": "Proposal to change the default serialization format from JSON to MessagePack for all internal storage and network messages. Benchmarks show 3x smaller payloads and 2x faster serialization/deserialization.\n\nThis would be a breaking change for anyone reading raw storage files. Seeking team consensus before proceeding.",
+      "author": "james_wright",
+      "created_at": "2024-01-28T10:00:00Z",
+      "state": "closed",
+      "labels": ["decision", "breaking-change", "serialization"],
+      "comments": [
+        {
+          "id": "comment-007-1",
+          "author": "alex_torres",
+          "body": "I support this. The performance gains are significant. We should provide a migration tool and keep JSON as an optional serializer for users who need human-readable storage.",
+          "created_at": "2024-01-28T11:30:00Z"
+        },
+        {
+          "id": "comment-007-2",
+          "author": "priya_nair",
+          "body": "Agreed on the migration tool requirement. Also we need to bump the major version — this is a breaking change. I'd say MessagePack should be default in v3.0.",
+          "created_at": "2024-01-28T13:00:00Z"
+        },
+        {
+          "id": "comment-007-3",
+          "author": "sofia_lombardi",
+          "body": "From a documentation perspective, I need at least 2 weeks to update the serialization docs and migration guide before v3.0 release.",
+          "created_at": "2024-01-29T09:00:00Z"
+        },
+        {
+          "id": "comment-007-4",
+          "author": "james_wright",
+          "body": "Decision finalized: MessagePack will be the default serializer in v3.0. JSON remains available as a plugin. Migration tool will be included. Sofia's docs timeline accepted — v3.0 release pushed to accommodate documentation.",
+          "created_at": "2024-01-30T10:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "issue-008",
+      "type": "issue",
+      "title": "Plugin system design for custom storage backends",
+      "body": "As we add more backends (Redis, S3, etc.), we need a formal plugin system so community contributors can publish backends as separate packages without modifying the core library.\n\nProposed: a datasync-plugin-* naming convention and a PluginRegistry class that discovers and loads plugins at runtime.",
+      "author": "lena_hoffman",
+      "created_at": "2024-02-01T09:00:00Z",
+      "state": "open",
+      "labels": ["enhancement", "architecture", "plugins"],
+      "comments": [
+        {
+          "id": "comment-008-1",
+          "author": "maya_chen",
+          "body": "Love this idea. The plugin API should use entry points (Python) or module federation (JS) for zero-configuration discovery. I can prototype the PluginRegistry this sprint.",
+          "created_at": "2024-02-01T11:00:00Z"
+        },
+        {
+          "id": "comment-008-2",
+          "author": "kwame_asante",
+          "body": "We'd use this at TechFlow to build a custom DynamoDB backend. Is there a timeline? We're willing to co-design the plugin API if it helps move this forward.",
+          "created_at": "2024-02-02T08:30:00Z"
+        }
+      ]
+    }
+  ]
+}

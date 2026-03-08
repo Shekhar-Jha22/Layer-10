@@ -1,0 +1,1516 @@
+{
+  "entities": {
+    "person-alex_torres": {
+      "id": "person-alex_torres",
+      "type": "Person",
+      "canonical_name": "Alex Torres",
+      "aliases": [
+        "alex_torres",
+        "@alex_torres",
+        "Torres",
+        "alex_torres",
+        "@alex_torres"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "issue-issue-001": {
+      "id": "issue-issue-001",
+      "type": "Issue",
+      "canonical_name": "Race condition in SyncEngine when multiple writers access same key",
+      "aliases": [
+        "issue-001"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "person-maya_chen": {
+      "id": "person-maya_chen",
+      "type": "Person",
+      "canonical_name": "Maya Chen",
+      "aliases": [
+        "maya_chen",
+        "@maya_chen",
+        "Chen",
+        "maya.chen@datasync.io",
+        "maya_chen",
+        "@maya_chen"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "person-priya_nair": {
+      "id": "person-priya_nair",
+      "type": "Person",
+      "canonical_name": "Priya Nair",
+      "aliases": [
+        "priya_nair",
+        "@priya_nair",
+        "Nair",
+        "priya_nair",
+        "@priya_nair"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-syncengine": {
+      "id": "component-syncengine",
+      "type": "Component",
+      "canonical_name": "SyncEngine",
+      "aliases": [
+        "sync engine",
+        "SyncEngine.merge()",
+        "SyncEngine.close()"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "version-2_1_0": {
+      "id": "version-2_1_0",
+      "type": "Version",
+      "canonical_name": "2.1.0",
+      "aliases": [
+        "v2.1.0"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "version-2_3_1": {
+      "id": "version-2_3_1",
+      "type": "Version",
+      "canonical_name": "2.3.1",
+      "aliases": [
+        "v2.3.1"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "version-2_4_0": {
+      "id": "version-2_4_0",
+      "type": "Version",
+      "canonical_name": "2.4.0",
+      "aliases": [
+        "v2.4.0"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-concurrencymodule": {
+      "id": "component-concurrencymodule",
+      "type": "Component",
+      "canonical_name": "ConcurrencyModule",
+      "aliases": [],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-readwritelock": {
+      "id": "component-readwritelock",
+      "type": "Component",
+      "canonical_name": "ReadWriteLock",
+      "aliases": [],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-casapproach": {
+      "id": "component-casapproach",
+      "type": "Component",
+      "canonical_name": "CASApproach",
+      "aliases": [],
+      "properties": {},
+      "merged_from": []
+    },
+    "person-lena_hoffman": {
+      "id": "person-lena_hoffman",
+      "type": "Person",
+      "canonical_name": "Lena Hoffman",
+      "aliases": [
+        "lena_hoffman",
+        "@lena_hoffman",
+        "Hoffman",
+        "lena_hoffman",
+        "@lena_hoffman"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "issue-issue-002": {
+      "id": "issue-issue-002",
+      "type": "Issue",
+      "canonical_name": "Add support for Redis as a backend storage provider",
+      "aliases": [
+        "issue-002"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "person-james_wright": {
+      "id": "person-james_wright",
+      "type": "Person",
+      "canonical_name": "James Wright",
+      "aliases": [
+        "james_wright",
+        "@james_wright",
+        "Wright",
+        "james_wright",
+        "@james_wright"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "technology-redis": {
+      "id": "technology-redis",
+      "type": "Technology",
+      "canonical_name": "Redis",
+      "aliases": [
+        "redis",
+        "RedisBackend",
+        "redis backend"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "org-acme_corp": {
+      "id": "org-acme_corp",
+      "type": "Organization",
+      "canonical_name": "Acme Corp",
+      "aliases": [
+        "Acme",
+        "acme corp",
+        "acme"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-storageprovider": {
+      "id": "component-storageprovider",
+      "type": "Component",
+      "canonical_name": "StorageProvider",
+      "aliases": [
+        "storage provider",
+        "StorageProvider interface"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "person-raj_patel": {
+      "id": "person-raj_patel",
+      "type": "Person",
+      "canonical_name": "Raj Patel",
+      "aliases": [
+        "raj_patel",
+        "@raj_patel",
+        "Patel",
+        "raj_patel",
+        "@raj_patel"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "issue-issue-003": {
+      "id": "issue-issue-003",
+      "type": "Issue",
+      "canonical_name": "Performance regression in v2.3.0: sync throughput dropped 40%",
+      "aliases": [
+        "issue-003"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-auditlog": {
+      "id": "component-auditlog",
+      "type": "Component",
+      "canonical_name": "AuditLog",
+      "aliases": [],
+      "properties": {},
+      "merged_from": []
+    },
+    "version-2_3_0": {
+      "id": "version-2_3_0",
+      "type": "Version",
+      "canonical_name": "2.3.0",
+      "aliases": [
+        "v2.3.0"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "version-2_2_1": {
+      "id": "version-2_2_1",
+      "type": "Version",
+      "canonical_name": "2.2.1",
+      "aliases": [
+        "v2.2.1"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-ringbuffer": {
+      "id": "component-ringbuffer",
+      "type": "Component",
+      "canonical_name": "RingBuffer",
+      "aliases": [],
+      "properties": {},
+      "merged_from": []
+    },
+    "person-sofia_lombardi": {
+      "id": "person-sofia_lombardi",
+      "type": "Person",
+      "canonical_name": "Sofia Lombardi",
+      "aliases": [
+        "sofia_lombardi",
+        "@sofia_lombardi",
+        "Lombardi",
+        "sofia_lombardi",
+        "@sofia_lombardi"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "issue-issue-004": {
+      "id": "issue-issue-004",
+      "type": "Issue",
+      "canonical_name": "Document the conflict resolution policy for concurrent edits",
+      "aliases": [
+        "issue-004"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-conflictresolver": {
+      "id": "component-conflictresolver",
+      "type": "Component",
+      "canonical_name": "ConflictResolver",
+      "aliases": [
+        "conflict resolver",
+        "ConflictResolver.java",
+        "ConflictResolver interface"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-readme": {
+      "id": "component-readme",
+      "type": "Component",
+      "canonical_name": "README",
+      "aliases": [],
+      "properties": {},
+      "merged_from": []
+    },
+    "person-kwame_asante": {
+      "id": "person-kwame_asante",
+      "type": "Person",
+      "canonical_name": "Kwame Asante",
+      "aliases": [
+        "kwame_asante",
+        "@kwame_asante",
+        "Asante",
+        "kwame_asante",
+        "@kwame_asante"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "issue-issue-005": {
+      "id": "issue-issue-005",
+      "type": "Issue",
+      "canonical_name": "Add Prometheus metrics endpoint for operational visibility",
+      "aliases": [
+        "issue-005"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "org-techflow_inc": {
+      "id": "org-techflow_inc",
+      "type": "Organization",
+      "canonical_name": "TechFlow Inc",
+      "aliases": [
+        "TechFlow",
+        "techflow",
+        "TechFlow Inc.",
+        "techflow inc"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "technology-opentelemetry": {
+      "id": "technology-opentelemetry",
+      "type": "Technology",
+      "canonical_name": "OpenTelemetry",
+      "aliases": [
+        "opentelemetry",
+        "otel",
+        "OTel",
+        "OTLP"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "technology-prometheus": {
+      "id": "technology-prometheus",
+      "type": "Technology",
+      "canonical_name": "Prometheus",
+      "aliases": [
+        "prometheus",
+        "prometheus-client"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "version-2_5_0": {
+      "id": "version-2_5_0",
+      "type": "Version",
+      "canonical_name": "2.5.0",
+      "aliases": [
+        "v2.5.0"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "person-nina_okafor": {
+      "id": "person-nina_okafor",
+      "type": "Person",
+      "canonical_name": "Nina Okafor",
+      "aliases": [
+        "nina_okafor",
+        "@nina_okafor",
+        "Okafor",
+        "nina_okafor",
+        "@nina_okafor"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "issue-issue-006": {
+      "id": "issue-issue-006",
+      "type": "Issue",
+      "canonical_name": "SyncEngine.close() leaks file handles on Windows",
+      "aliases": [
+        "issue-006"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "technology-sqlite": {
+      "id": "technology-sqlite",
+      "type": "Technology",
+      "canonical_name": "SQLite",
+      "aliases": [
+        "sqlite",
+        "SQLite backend",
+        "SQLite 3.40"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "version-2_3_2": {
+      "id": "version-2_3_2",
+      "type": "Version",
+      "canonical_name": "2.3.2",
+      "aliases": [
+        "v2.3.2"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "issue-issue-007": {
+      "id": "issue-issue-007",
+      "type": "Issue",
+      "canonical_name": "Decision: Switch default serialization from JSON to MessagePack",
+      "aliases": [
+        "issue-007"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "technology-messagepack": {
+      "id": "technology-messagepack",
+      "type": "Technology",
+      "canonical_name": "MessagePack",
+      "aliases": [
+        "messagepack",
+        "msgpack",
+        "message pack"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "version-3_0": {
+      "id": "version-3_0",
+      "type": "Version",
+      "canonical_name": "3.0",
+      "aliases": [
+        "v3.0"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "issue-issue-008": {
+      "id": "issue-issue-008",
+      "type": "Issue",
+      "canonical_name": "Plugin system design for custom storage backends",
+      "aliases": [
+        "issue-008"
+      ],
+      "properties": {},
+      "merged_from": []
+    },
+    "component-pluginregistry": {
+      "id": "component-pluginregistry",
+      "type": "Component",
+      "canonical_name": "PluginRegistry",
+      "aliases": [],
+      "properties": {},
+      "merged_from": []
+    }
+  },
+  "claims": {
+    "bda5c432a297acfe": {
+      "id": "bda5c432a297acfe",
+      "claim_type": "authored",
+      "subject_id": "person-alex_torres",
+      "object_id": "issue-issue-001",
+      "evidence": [
+        {
+          "source_id": "issue-001",
+          "source_type": "Issue",
+          "excerpt": "Issue authored by alex_torres",
+          "timestamp": "2024-01-08T09:14:22Z",
+          "author": "alex_torres",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-08T09:14:22Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "738aa74c61dab2c1": {
+      "id": "738aa74c61dab2c1",
+      "claim_type": "assigned_to",
+      "subject_id": "issue-issue-001",
+      "object_id": "person-maya_chen",
+      "evidence": [
+        {
+          "source_id": "issue-001",
+          "source_type": "Issue",
+          "excerpt": "Assigning this to @maya_chen since she owns the concurrency module.",
+          "timestamp": "2024-01-08T09:14:22Z",
+          "author": "alex_torres",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-08T09:14:22Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "cda928caaa2914de": {
+      "id": "cda928caaa2914de",
+      "claim_type": "owns_component",
+      "subject_id": "person-maya_chen",
+      "object_id": "component-syncengine",
+      "evidence": [
+        {
+          "source_id": "issue-001",
+          "source_type": "Issue",
+          "excerpt": "she owns the concurrency module",
+          "timestamp": "2024-01-08T09:14:22Z",
+          "author": "alex_torres",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-08T09:14:22Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "cbdeef3f6f6c5232": {
+      "id": "cbdeef3f6f6c5232",
+      "claim_type": "affects_version",
+      "subject_id": "issue-issue-001",
+      "object_id": "version-2_1_0",
+      "evidence": [
+        {
+          "source_id": "issue-001",
+          "source_type": "Issue",
+          "excerpt": "Affects versions 2.1.0 through 2.3.1",
+          "timestamp": "2024-01-08T09:14:22Z",
+          "author": "alex_torres",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-08T09:14:22Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "a5f751c9a681a085"
+      ],
+      "superseded_by": null
+    },
+    "a5f751c9a681a085": {
+      "id": "a5f751c9a681a085",
+      "claim_type": "affects_version",
+      "subject_id": "issue-issue-001",
+      "object_id": "version-2_3_1",
+      "evidence": [
+        {
+          "source_id": "issue-001",
+          "source_type": "Issue",
+          "excerpt": "Affects versions 2.1.0 through 2.3.1",
+          "timestamp": "2024-01-08T09:14:22Z",
+          "author": "alex_torres",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-08T09:14:22Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "cbdeef3f6f6c5232"
+      ],
+      "superseded_by": null
+    },
+    "19cf71c7f648cd39": {
+      "id": "19cf71c7f648cd39",
+      "claim_type": "fixed_in_version",
+      "subject_id": "issue-issue-001",
+      "object_id": "version-2_4_0",
+      "evidence": [
+        {
+          "source_id": "issue-001",
+          "source_type": "Issue",
+          "excerpt": "we need a fix before the 2.4.0 release",
+          "timestamp": "2024-01-08T09:14:22Z",
+          "author": "alex_torres",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-08T09:14:22Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "7308036a50573a55": {
+      "id": "7308036a50573a55",
+      "claim_type": "uses_technology",
+      "subject_id": "component-syncengine",
+      "object_id": "component-concurrencymodule",
+      "evidence": [
+        {
+          "source_id": "issue-001",
+          "source_type": "Issue",
+          "excerpt": "concurrency module",
+          "timestamp": "2024-01-08T09:14:22Z",
+          "author": "alex_torres",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-08T09:14:22Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "414103465ee8b439": {
+      "id": "414103465ee8b439",
+      "claim_type": "proposed_decision",
+      "subject_id": "person-maya_chen",
+      "object_id": "component-readwritelock",
+      "evidence": [
+        {
+          "source_id": "comment-001-1",
+          "source_type": "Comment",
+          "excerpt": "I'll implement a ReadWriteLock here",
+          "timestamp": "2024-01-08T11:30:00Z",
+          "author": "maya_chen",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-08T11:30:00Z",
+        "valid_until": null,
+        "is_current": false
+      },
+      "conflicts_with": [],
+      "superseded_by": "c20bc5a53c500081"
+    },
+    "6eb6a36f43388267": {
+      "id": "6eb6a36f43388267",
+      "claim_type": "proposed_decision",
+      "subject_id": "person-priya_nair",
+      "object_id": "component-casapproach",
+      "evidence": [
+        {
+          "source_id": "comment-001-2",
+          "source_type": "Comment",
+          "excerpt": "consider using optimistic concurrency with CAS operations",
+          "timestamp": "2024-01-09T08:00:00Z",
+          "author": "priya_nair",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-09T08:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "234d84985c60042e",
+        "e7e661f4d0404272"
+      ],
+      "superseded_by": null
+    },
+    "c20bc5a53c500081": {
+      "id": "c20bc5a53c500081",
+      "claim_type": "approved_decision",
+      "subject_id": "person-maya_chen",
+      "object_id": "component-casapproach",
+      "evidence": [
+        {
+          "source_id": "comment-001-3",
+          "source_type": "Comment",
+          "excerpt": "I'm going with CAS + fallback to mutex",
+          "timestamp": "2024-01-10T14:20:00Z",
+          "author": "maya_chen",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-10T14:20:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "c420905bd6d321bd": {
+      "id": "c420905bd6d321bd",
+      "claim_type": "implemented_fix",
+      "subject_id": "person-maya_chen",
+      "object_id": "issue-issue-001",
+      "evidence": [
+        {
+          "source_id": "comment-001-3",
+          "source_type": "Comment",
+          "excerpt": "PR #47 is up for review",
+          "timestamp": "2024-01-10T14:20:00Z",
+          "author": "maya_chen",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-10T14:20:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "c4f433c376116909"
+      ],
+      "superseded_by": null
+    },
+    "63b3485ef1636c23": {
+      "id": "63b3485ef1636c23",
+      "claim_type": "authored",
+      "subject_id": "person-lena_hoffman",
+      "object_id": "issue-issue-002",
+      "evidence": [
+        {
+          "source_id": "issue-002",
+          "source_type": "Issue",
+          "excerpt": "Issue authored by lena_hoffman",
+          "timestamp": "2024-01-12T16:45:00Z",
+          "author": "lena_hoffman",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-12T16:45:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "9904c9620c81b518"
+      ],
+      "superseded_by": null
+    },
+    "0348fab6e1deb1ce": {
+      "id": "0348fab6e1deb1ce",
+      "claim_type": "works_at",
+      "subject_id": "person-lena_hoffman",
+      "object_id": "org-acme_corp",
+      "evidence": [
+        {
+          "source_id": "issue-002",
+          "source_type": "Issue",
+          "excerpt": "our team at Acme Corp",
+          "timestamp": "2024-01-12T16:45:00Z",
+          "author": "lena_hoffman",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-12T16:45:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "cdf78bb6e8b81633": {
+      "id": "cdf78bb6e8b81633",
+      "claim_type": "proposed_decision",
+      "subject_id": "person-lena_hoffman",
+      "object_id": "technology-redis",
+      "evidence": [
+        {
+          "source_id": "issue-002",
+          "source_type": "Issue",
+          "excerpt": "Proposing we add a RedisBackend class implementing the StorageProvider interface",
+          "timestamp": "2024-01-12T16:45:00Z",
+          "author": "lena_hoffman",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-12T16:45:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "f2b187fca8bce10b"
+      ],
+      "superseded_by": null
+    },
+    "b84e3d3513d06096": {
+      "id": "b84e3d3513d06096",
+      "claim_type": "implemented_fix",
+      "subject_id": "person-lena_hoffman",
+      "object_id": "issue-issue-002",
+      "evidence": [
+        {
+          "source_id": "comment-002-3",
+          "source_type": "Comment",
+          "excerpt": "I've opened PR #52 with an initial implementation",
+          "timestamp": "2024-01-20T15:30:00Z",
+          "author": "lena_hoffman",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-20T15:30:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "84cc50ae39f08e6d": {
+      "id": "84cc50ae39f08e6d",
+      "claim_type": "authored",
+      "subject_id": "person-raj_patel",
+      "object_id": "issue-issue-003",
+      "evidence": [
+        {
+          "source_id": "issue-003",
+          "source_type": "Issue",
+          "excerpt": "Issue authored by raj_patel",
+          "timestamp": "2024-01-15T13:20:00Z",
+          "author": "raj_patel",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-15T13:20:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "45de2d987689b5ac": {
+      "id": "45de2d987689b5ac",
+      "claim_type": "affects_version",
+      "subject_id": "issue-issue-003",
+      "object_id": "version-2_3_0",
+      "evidence": [
+        {
+          "source_id": "issue-003",
+          "source_type": "Issue",
+          "excerpt": "After upgrading from 2.2.1 to 2.3.0, our sync throughput dropped",
+          "timestamp": "2024-01-15T13:20:00Z",
+          "author": "raj_patel",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-15T13:20:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "73438623dd8f3342": {
+      "id": "73438623dd8f3342",
+      "claim_type": "implemented_fix",
+      "subject_id": "person-james_wright",
+      "object_id": "issue-issue-003",
+      "evidence": [
+        {
+          "source_id": "comment-003-3",
+          "source_type": "Comment",
+          "excerpt": "Implemented async audit logging with a configurable ring buffer",
+          "timestamp": "2024-01-17T14:00:00Z",
+          "author": "james_wright",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-17T14:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "234d84985c60042e": {
+      "id": "234d84985c60042e",
+      "claim_type": "proposed_decision",
+      "subject_id": "person-priya_nair",
+      "object_id": "component-ringbuffer",
+      "evidence": [
+        {
+          "source_id": "comment-003-2",
+          "source_type": "Comment",
+          "excerpt": "consider using a ring buffer for the audit log with configurable flush intervals",
+          "timestamp": "2024-01-16T09:30:00Z",
+          "author": "priya_nair",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-16T09:30:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "6eb6a36f43388267",
+        "e7e661f4d0404272"
+      ],
+      "superseded_by": null
+    },
+    "ce2b3fdb96f1dd93": {
+      "id": "ce2b3fdb96f1dd93",
+      "claim_type": "authored",
+      "subject_id": "person-sofia_lombardi",
+      "object_id": "issue-issue-004",
+      "evidence": [
+        {
+          "source_id": "issue-004",
+          "source_type": "Issue",
+          "excerpt": "Issue authored by sofia_lombardi",
+          "timestamp": "2024-01-18T10:00:00Z",
+          "author": "sofia_lombardi",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-18T10:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "d03e9045cb01f49b": {
+      "id": "d03e9045cb01f49b",
+      "claim_type": "owns_component",
+      "subject_id": "person-alex_torres",
+      "object_id": "component-readme",
+      "evidence": [
+        {
+          "source_id": "comment-004-1",
+          "source_type": "Comment",
+          "excerpt": "I wrote that section",
+          "timestamp": "2024-01-18T14:30:00Z",
+          "author": "alex_torres",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-18T14:30:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "bd74b2a55157951d": {
+      "id": "bd74b2a55157951d",
+      "claim_type": "implemented_fix",
+      "subject_id": "person-sofia_lombardi",
+      "object_id": "issue-issue-004",
+      "evidence": [
+        {
+          "source_id": "comment-004-3",
+          "source_type": "Comment",
+          "excerpt": "PR #50 updates the docs with accurate conflict resolution description",
+          "timestamp": "2024-01-22T11:00:00Z",
+          "author": "sofia_lombardi",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-22T11:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "4abcde684600cad9": {
+      "id": "4abcde684600cad9",
+      "claim_type": "authored",
+      "subject_id": "person-kwame_asante",
+      "object_id": "issue-issue-005",
+      "evidence": [
+        {
+          "source_id": "issue-005",
+          "source_type": "Issue",
+          "excerpt": "Issue authored by kwame_asante",
+          "timestamp": "2024-01-20T11:00:00Z",
+          "author": "kwame_asante",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-20T11:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "e6983bad09032d31": {
+      "id": "e6983bad09032d31",
+      "claim_type": "works_at",
+      "subject_id": "person-kwame_asante",
+      "object_id": "org-techflow_inc",
+      "evidence": [
+        {
+          "source_id": "issue-005",
+          "source_type": "Issue",
+          "excerpt": "our team at TechFlow Inc.",
+          "timestamp": "2024-01-20T11:00:00Z",
+          "author": "kwame_asante",
+          "confidence": 0.9
+        },
+        {
+          "source_id": "issue-008",
+          "source_type": "Issue",
+          "excerpt": "We'd use this at TechFlow to build a custom DynamoDB backend",
+          "timestamp": "2024-02-01T09:00:00Z",
+          "author": "lena_hoffman",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-20T11:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "f4a644faaee3dcb6": {
+      "id": "f4a644faaee3dcb6",
+      "claim_type": "proposed_decision",
+      "subject_id": "person-kwame_asante",
+      "object_id": "technology-prometheus",
+      "evidence": [
+        {
+          "source_id": "issue-005",
+          "source_type": "Issue",
+          "excerpt": "We need a /metrics endpoint compatible with Prometheus",
+          "timestamp": "2024-01-20T11:00:00Z",
+          "author": "kwame_asante",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-20T11:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "e7e661f4d0404272": {
+      "id": "e7e661f4d0404272",
+      "claim_type": "proposed_decision",
+      "subject_id": "person-priya_nair",
+      "object_id": "technology-opentelemetry",
+      "evidence": [
+        {
+          "source_id": "comment-005-1",
+          "source_type": "Comment",
+          "excerpt": "we were planning to add OpenTelemetry support",
+          "timestamp": "2024-01-21T09:00:00Z",
+          "author": "priya_nair",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-21T09:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "6eb6a36f43388267",
+        "234d84985c60042e"
+      ],
+      "superseded_by": null
+    },
+    "f0fdc9774b82a4ec": {
+      "id": "f0fdc9774b82a4ec",
+      "claim_type": "fixed_in_version",
+      "subject_id": "issue-issue-005",
+      "object_id": "version-2_5_0",
+      "evidence": [
+        {
+          "source_id": "comment-005-3",
+          "source_type": "Comment",
+          "excerpt": "Target: v2.5.0",
+          "timestamp": "2024-01-22T14:00:00Z",
+          "author": "priya_nair",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-22T14:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "b6c25fb6bca7b457": {
+      "id": "b6c25fb6bca7b457",
+      "claim_type": "authored",
+      "subject_id": "person-nina_okafor",
+      "object_id": "issue-issue-006",
+      "evidence": [
+        {
+          "source_id": "issue-006",
+          "source_type": "Issue",
+          "excerpt": "Issue authored by nina_okafor",
+          "timestamp": "2024-01-25T08:30:00Z",
+          "author": "nina_okafor",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-25T08:30:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "f750e49993a9f7d8": {
+      "id": "f750e49993a9f7d8",
+      "claim_type": "affects_version",
+      "subject_id": "issue-issue-006",
+      "object_id": "version-2_3_1",
+      "evidence": [
+        {
+          "source_id": "issue-006",
+          "source_type": "Issue",
+          "excerpt": "DataSync 2.3.1 with Python 3.11 and SQLite 3.40",
+          "timestamp": "2024-01-25T08:30:00Z",
+          "author": "nina_okafor",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-25T08:30:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "c4f433c376116909": {
+      "id": "c4f433c376116909",
+      "claim_type": "implemented_fix",
+      "subject_id": "person-maya_chen",
+      "object_id": "issue-issue-006",
+      "evidence": [
+        {
+          "source_id": "comment-006-1",
+          "source_type": "Comment",
+          "excerpt": "Fix: explicitly close all connections in shutdown sequence",
+          "timestamp": "2024-01-25T11:00:00Z",
+          "author": "maya_chen",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-25T11:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "c420905bd6d321bd"
+      ],
+      "superseded_by": null
+    },
+    "846841f9efb809f8": {
+      "id": "846841f9efb809f8",
+      "claim_type": "fixed_in_version",
+      "subject_id": "issue-issue-006",
+      "object_id": "version-2_3_2",
+      "evidence": [
+        {
+          "source_id": "comment-006-3",
+          "source_type": "Comment",
+          "excerpt": "this fix will be in 2.3.2 which we're releasing this week",
+          "timestamp": "2024-01-26T14:30:00Z",
+          "author": "james_wright",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-26T14:30:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "9e35af7476d0a0dc": {
+      "id": "9e35af7476d0a0dc",
+      "claim_type": "authored",
+      "subject_id": "person-james_wright",
+      "object_id": "issue-issue-007",
+      "evidence": [
+        {
+          "source_id": "issue-007",
+          "source_type": "Issue",
+          "excerpt": "Issue authored by james_wright",
+          "timestamp": "2024-01-28T10:00:00Z",
+          "author": "james_wright",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-28T10:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "437499bcd406dd52": {
+      "id": "437499bcd406dd52",
+      "claim_type": "proposed_decision",
+      "subject_id": "person-james_wright",
+      "object_id": "technology-messagepack",
+      "evidence": [
+        {
+          "source_id": "issue-007",
+          "source_type": "Issue",
+          "excerpt": "Proposal to change the default serialization format from JSON to MessagePack",
+          "timestamp": "2024-01-28T10:00:00Z",
+          "author": "james_wright",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-28T10:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "42edb45ae336ba38": {
+      "id": "42edb45ae336ba38",
+      "claim_type": "approved_decision",
+      "subject_id": "person-james_wright",
+      "object_id": "technology-messagepack",
+      "evidence": [
+        {
+          "source_id": "comment-007-4",
+          "source_type": "Comment",
+          "excerpt": "Decision finalized: MessagePack will be the default serializer in v3.0",
+          "timestamp": "2024-01-30T10:00:00Z",
+          "author": "james_wright",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-30T10:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "0134a599ee5e7a1d": {
+      "id": "0134a599ee5e7a1d",
+      "claim_type": "fixed_in_version",
+      "subject_id": "issue-issue-007",
+      "object_id": "version-3_0",
+      "evidence": [
+        {
+          "source_id": "comment-007-4",
+          "source_type": "Comment",
+          "excerpt": "MessagePack will be the default serializer in v3.0",
+          "timestamp": "2024-01-30T10:00:00Z",
+          "author": "james_wright",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-01-30T10:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [],
+      "superseded_by": null
+    },
+    "9904c9620c81b518": {
+      "id": "9904c9620c81b518",
+      "claim_type": "authored",
+      "subject_id": "person-lena_hoffman",
+      "object_id": "issue-issue-008",
+      "evidence": [
+        {
+          "source_id": "issue-008",
+          "source_type": "Issue",
+          "excerpt": "Issue authored by lena_hoffman",
+          "timestamp": "2024-02-01T09:00:00Z",
+          "author": "lena_hoffman",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-02-01T09:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "63b3485ef1636c23"
+      ],
+      "superseded_by": null
+    },
+    "f2b187fca8bce10b": {
+      "id": "f2b187fca8bce10b",
+      "claim_type": "proposed_decision",
+      "subject_id": "person-lena_hoffman",
+      "object_id": "component-pluginregistry",
+      "evidence": [
+        {
+          "source_id": "issue-008",
+          "source_type": "Issue",
+          "excerpt": "a datasync-plugin-* naming convention and a PluginRegistry class",
+          "timestamp": "2024-02-01T09:00:00Z",
+          "author": "lena_hoffman",
+          "confidence": 0.9
+        }
+      ],
+      "temporal": {
+        "valid_from": "2024-02-01T09:00:00Z",
+        "valid_until": null,
+        "is_current": true
+      },
+      "conflicts_with": [
+        "cdf78bb6e8b81633"
+      ],
+      "superseded_by": null
+    }
+  },
+  "artifacts": {
+    "issue-001": {
+      "id": "issue-001",
+      "type": "Issue",
+      "title": "Race condition in SyncEngine when multiple writers access same key",
+      "created_at": "2024-01-08T09:14:22Z"
+    },
+    "issue-002": {
+      "id": "issue-002",
+      "type": "Issue",
+      "title": "Add support for Redis as a backend storage provider",
+      "created_at": "2024-01-12T16:45:00Z"
+    },
+    "issue-003": {
+      "id": "issue-003",
+      "type": "Issue",
+      "title": "Performance regression in v2.3.0: sync throughput dropped 40%",
+      "created_at": "2024-01-15T13:20:00Z"
+    },
+    "issue-004": {
+      "id": "issue-004",
+      "type": "Issue",
+      "title": "Document the conflict resolution policy for concurrent edits",
+      "created_at": "2024-01-18T10:00:00Z"
+    },
+    "issue-005": {
+      "id": "issue-005",
+      "type": "Issue",
+      "title": "Add Prometheus metrics endpoint for operational visibility",
+      "created_at": "2024-01-20T11:00:00Z"
+    },
+    "issue-006": {
+      "id": "issue-006",
+      "type": "Issue",
+      "title": "SyncEngine.close() leaks file handles on Windows",
+      "created_at": "2024-01-25T08:30:00Z"
+    },
+    "issue-007": {
+      "id": "issue-007",
+      "type": "Issue",
+      "title": "Decision: Switch default serialization from JSON to MessagePack",
+      "created_at": "2024-01-28T10:00:00Z"
+    },
+    "issue-008": {
+      "id": "issue-008",
+      "type": "Issue",
+      "title": "Plugin system design for custom storage backends",
+      "created_at": "2024-02-01T09:00:00Z"
+    }
+  },
+  "entity_index": {
+    "alex torres": "person-alex_torres",
+    "alex_torres": "person-alex_torres",
+    "@alex_torres": "person-alex_torres",
+    "torres": "person-alex_torres",
+    "race condition in syncengine when multiple writers access same key": "issue-issue-001",
+    "issue-001": "issue-issue-001",
+    "maya chen": "person-maya_chen",
+    "maya_chen": "person-maya_chen",
+    "@maya_chen": "person-maya_chen",
+    "chen": "person-maya_chen",
+    "maya.chen@datasync.io": "person-maya_chen",
+    "priya nair": "person-priya_nair",
+    "priya_nair": "person-priya_nair",
+    "@priya_nair": "person-priya_nair",
+    "nair": "person-priya_nair",
+    "syncengine": "component-syncengine",
+    "sync engine": "component-syncengine",
+    "syncengine.merge()": "component-syncengine",
+    "syncengine.close()": "component-syncengine",
+    "2.1.0": "version-2_1_0",
+    "v2.1.0": "version-2_1_0",
+    "2.3.1": "version-2_3_1",
+    "v2.3.1": "version-2_3_1",
+    "2.4.0": "version-2_4_0",
+    "v2.4.0": "version-2_4_0",
+    "concurrencymodule": "component-concurrencymodule",
+    "readwritelock": "component-readwritelock",
+    "casapproach": "component-casapproach",
+    "lena hoffman": "person-lena_hoffman",
+    "lena_hoffman": "person-lena_hoffman",
+    "@lena_hoffman": "person-lena_hoffman",
+    "hoffman": "person-lena_hoffman",
+    "add support for redis as a backend storage provider": "issue-issue-002",
+    "issue-002": "issue-issue-002",
+    "james wright": "person-james_wright",
+    "james_wright": "person-james_wright",
+    "@james_wright": "person-james_wright",
+    "wright": "person-james_wright",
+    "redis": "technology-redis",
+    "redisbackend": "technology-redis",
+    "redis backend": "technology-redis",
+    "acme corp": "org-acme_corp",
+    "acme": "org-acme_corp",
+    "storageprovider": "component-storageprovider",
+    "storage provider": "component-storageprovider",
+    "storageprovider interface": "component-storageprovider",
+    "raj patel": "person-raj_patel",
+    "raj_patel": "person-raj_patel",
+    "@raj_patel": "person-raj_patel",
+    "patel": "person-raj_patel",
+    "performance regression in v2.3.0: sync throughput dropped 40%": "issue-issue-003",
+    "issue-003": "issue-issue-003",
+    "auditlog": "component-auditlog",
+    "2.3.0": "version-2_3_0",
+    "v2.3.0": "version-2_3_0",
+    "2.2.1": "version-2_2_1",
+    "v2.2.1": "version-2_2_1",
+    "ringbuffer": "component-ringbuffer",
+    "sofia lombardi": "person-sofia_lombardi",
+    "sofia_lombardi": "person-sofia_lombardi",
+    "@sofia_lombardi": "person-sofia_lombardi",
+    "lombardi": "person-sofia_lombardi",
+    "document the conflict resolution policy for concurrent edits": "issue-issue-004",
+    "issue-004": "issue-issue-004",
+    "conflictresolver": "component-conflictresolver",
+    "conflict resolver": "component-conflictresolver",
+    "conflictresolver.java": "component-conflictresolver",
+    "conflictresolver interface": "component-conflictresolver",
+    "readme": "component-readme",
+    "kwame asante": "person-kwame_asante",
+    "kwame_asante": "person-kwame_asante",
+    "@kwame_asante": "person-kwame_asante",
+    "asante": "person-kwame_asante",
+    "add prometheus metrics endpoint for operational visibility": "issue-issue-005",
+    "issue-005": "issue-issue-005",
+    "techflow inc": "org-techflow_inc",
+    "techflow": "org-techflow_inc",
+    "techflow inc.": "org-techflow_inc",
+    "opentelemetry": "technology-opentelemetry",
+    "otel": "technology-opentelemetry",
+    "otlp": "technology-opentelemetry",
+    "prometheus": "technology-prometheus",
+    "prometheus-client": "technology-prometheus",
+    "2.5.0": "version-2_5_0",
+    "v2.5.0": "version-2_5_0",
+    "nina okafor": "person-nina_okafor",
+    "nina_okafor": "person-nina_okafor",
+    "@nina_okafor": "person-nina_okafor",
+    "okafor": "person-nina_okafor",
+    "syncengine.close() leaks file handles on windows": "issue-issue-006",
+    "issue-006": "issue-issue-006",
+    "sqlite": "technology-sqlite",
+    "sqlite backend": "technology-sqlite",
+    "sqlite 3.40": "technology-sqlite",
+    "2.3.2": "version-2_3_2",
+    "v2.3.2": "version-2_3_2",
+    "decision: switch default serialization from json to messagepack": "issue-issue-007",
+    "issue-007": "issue-issue-007",
+    "messagepack": "technology-messagepack",
+    "msgpack": "technology-messagepack",
+    "message pack": "technology-messagepack",
+    "3.0": "version-3_0",
+    "v3.0": "version-3_0",
+    "plugin system design for custom storage backends": "issue-issue-008",
+    "issue-008": "issue-issue-008",
+    "pluginregistry": "component-pluginregistry"
+  },
+  "stats": {
+    "entity_count": 42,
+    "claim_count": 37,
+    "artifact_count": 8
+  }
+}
